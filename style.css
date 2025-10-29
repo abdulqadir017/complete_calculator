@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(173, 163, 163);
+    color: white;
+}
+
+.head{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.head>h3{
+    font-size: 35px;
+    color: rgb(15, 3, 21);
+}
+
+
+
+
+.head>h3>span{
+    color: rgb(6, 5, 13);
+}
+
+
+#num:hover{
+     background-color: rgb(6, 8, 12);
+    color: white;
+    border: 2px solid white;
+}
+
+
+#del:hover{
+     background-color: rgb(6, 8, 12);
+    color: white;
+    border: 2px solid white;
+}
+
+
+#Arro:hover{
+      background-color: rgb(6, 8, 12);
+    color: white;
+    border: 2px solid white;
+}
+
+
+#divi:hover{
+     background-color: rgb(6, 8, 12);
+    color: white;
+    border: 2px solid white;
+}
+
+#mul:hover{
+     background-color: rgb(6, 8, 12);
+    color: white;
+    border: 2px solid white;
+}
+
+
+#sub:hover{
+     background-color: rgb(6, 8, 12);
+    color: white;
+    border: 2px solid white;
+}
+
+
+#add:hover{
+     background-color: rgb(6, 8, 12);
+    color: white;
+    border: 2px solid white;
+}
+
+#ope:hover{
+     background-color: rgb(6, 8, 12);
+    color: white;
+    border: 2px solid white;
+}
+
+#cir:hover{
+     background-color: rgb(6, 8, 12);
+    color: white;
+    border: 2px solid white;
+}
+
+#per:hover{
+     background-color: rgb(6, 8, 12);
+    color: white;
+    border: 2px solid white;
+}
+
+
+.main-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+
+.box1{
+    height: 540px;
+    width: 380px;
+    border: 2 px solid white;
+    background-color: black;
+    border-radius: 20px;
+    
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+
+
+.btn>button{
+    height: 55px;
+    width: 60px;
+    border-radius: 100%;
+    font-size: 1.3rem;
+    border: none;
+}
+
+
+
+.btn1{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+    
+   
+}
+
+
+.btn1>button{
+    height: 55px;
+    width: 60px;
+    border-radius: 100%;
+    font-size: 1.3rem;
+    border: none;
+    
+}
+
+
+.pata_nahi{
+background-color:rgba(252, 164, 0, 0.849);
+border: none;
+}
+
+.input{
+display: flex;
+justify-content: center;
+margin-top: 50px;
+}
+
+.input>input{
+    height: 60px;
+    width: 300px;
+    background-color: white;
+    text-align: right;
+    font-size: 25px;
+    color: black;
+
+}
